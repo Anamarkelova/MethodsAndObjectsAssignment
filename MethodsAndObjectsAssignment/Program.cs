@@ -14,6 +14,10 @@
 
             // Call the method inherited from Person.
             employee.SayName();
+            // Refer to the Employee through the interface.
+            IQuittable quittableEmployee = employee;
+            // Call the Quit method through the interface reference.
+            quittableEmployee.Quit();
         }
     }
 }
